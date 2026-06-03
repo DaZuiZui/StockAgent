@@ -1,0 +1,48 @@
+market: global
+
+mode: fund_focus
+
+fund:
+  name: 摩根全球新兴市场混合(QDII)
+  full_name: 摩根全球新兴市场混合型证券投资基金(QDII)
+  code: "378006"
+  manager: 摩根基金管理(中国)有限公司
+  product_type: QDII mixed fund
+  benchmark: 摩根斯坦利新兴市场股票指数(总回报)
+
+themes:
+  - global emerging markets
+  - QDII emerging market equity fund
+
+direction_focus:
+  - bullish catalysts
+  - bearish risks
+  - fund impact: bullish or bearish
+  - position action: add watch, reduce watch, or hold
+  - fund NAV drivers
+  - top holding and sector impact
+  - currency and rate pressure
+  - RMB exchange-rate impact
+  - policy and regulation
+  - commodity sensitivity
+  - subscription and redemption announcements
+  - earnings and guidance
+
+discovery:
+  max_stocks: 12
+  max_news_per_stock: 5
+  lookback_hours: 24
+  include_etfs: true
+  include_adrs: true
+  include_fund_announcements: true
+  include_benchmark_moves: true
+  include_fx_moves: true
+
+report:
+  language: zh-CN
+  output_format: html
+  title: 摩根全球新兴市场混合(QDII)每日新闻跟踪
+  include_market_overview: true
+  include_fund_context: true
+  include_direction_points: true
+  avoid_direct_trading_advice: true

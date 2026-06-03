@@ -1,0 +1,81 @@
+{
+  "date": "2026-06-03",
+  "theme": "global emerging markets",
+  "title": "摩根全球新兴市场混合(QDII)每日新闻跟踪",
+  "fund": {
+    "name": "摩根全球新兴市场混合(QDII)",
+    "code": "378006",
+    "manager": "摩根基金管理(中国)有限公司",
+    "product_type": "QDII mixed fund",
+    "benchmark": "摩根斯坦利新兴市场股票指数(总回报)"
+  },
+  "market_overview": {
+    "summary": "示例数据：这只 QDII 的净值通常受到海外新兴市场股票、人民币汇率、AI 半导体链、资源股和区域政策变化共同影响，方向呈现多空交织。",
+    "sentiment": "mixed",
+    "fund_impact": "mixed",
+    "position_action": "hold",
+    "key_drivers": [
+      "海外新兴市场股票影响基金底层资产表现",
+      "人民币汇率影响 QDII 折算后的净值体验",
+      "AI、资源、金融和互联网等行业新闻影响基金相关持仓方向"
+    ]
+  },
+  "stocks": [
+    {
+      "ticker": "EEM",
+      "name": "iShares MSCI Emerging Markets ETF",
+      "asset_type": "ETF",
+      "country_or_region": "Emerging Markets",
+      "overall_stance": "mixed",
+      "fund_impact": "mixed",
+      "position_action": "hold",
+      "direction_points": [
+        "关注美元指数和美债收益率是否继续压制资金流入",
+        "关注中国、印度、巴西等权重市场的政策和盈利变化"
+      ],
+      "news": [
+        {
+          "title": "示例：新兴市场 ETF 资金流出现分化",
+          "url": "https://example.com/emerging-markets-etf-flow",
+          "source": "Example Only",
+          "published_at": "2026-06-03",
+          "summary": "这是示例新闻，用于测试 HTML 报告生成。真实自动化运行时，Codex 会替换为当天来源可靠的新闻。",
+          "stance": "mixed",
+          "fund_impact": "mixed",
+          "importance": 3,
+          "direction_points": [
+            "观察资金流入是否集中在少数国家或行业"
+          ]
+        }
+      ]
+    },
+    {
+      "ticker": "EWZ",
+      "name": "iShares MSCI Brazil ETF",
+      "asset_type": "ETF",
+      "country_or_region": "Brazil",
+      "overall_stance": "neutral",
+      "fund_impact": "neutral",
+      "position_action": "hold",
+      "direction_points": [
+        "关注大宗商品价格和巴西利率路径",
+        "关注本币汇率对外资情绪的影响"
+      ],
+      "news": [
+        {
+          "title": "示例：巴西市场等待利率和商品价格信号",
+          "url": "https://example.com/brazil-market-rates-commodities",
+          "source": "Example Only",
+          "published_at": "2026-06-03",
+          "summary": "这是示例新闻，用于演示方向点写法，不代表真实市场事件。",
+          "stance": "neutral",
+          "fund_impact": "neutral",
+          "importance": 2,
+          "direction_points": [
+            "等待更明确的利率和商品价格催化"
+          ]
+        }
+      ]
+    }
+  ]
+}
