@@ -1,5 +1,7 @@
 # StockAgent
 
+> **本仓库已停止维护。** 代码按最后一次提交保留，仅供阅读参考，不再接受 issue、pull request，也不再更新自动化或报告。
+
 一个学习版的 Codex 驱动 QDII 基金新闻 Agent，目前关注：
 
 ```text
